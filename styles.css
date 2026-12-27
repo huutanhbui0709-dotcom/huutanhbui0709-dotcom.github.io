@@ -529,12 +529,11 @@ a {
 .about-name {
   margin: 12px 0 22px;
   font-family: "Space Grotesk", sans-serif;
-  font-size: clamp(2.4rem, 4.4vw, 3.6rem);
+  font-size: clamp(1.85rem, 3.3vw, 2.85rem);
   font-weight: 700;
-  line-height: 1.05;
+  line-height: 1.12;
   letter-spacing: -0.03em;
-  display: flex;
-  flex-direction: column;
+  white-space: nowrap;
 }
 
 .about-bio {
@@ -1432,6 +1431,10 @@ a {
 
   .tech-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .about-name {
+    font-size: clamp(1.45rem, 6vw, 2rem);
   }
 }
 
