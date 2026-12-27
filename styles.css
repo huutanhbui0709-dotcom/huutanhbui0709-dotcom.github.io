@@ -925,7 +925,7 @@ a {
 }
 
 .tech-tile {
-  padding: 26px 16px;
+  padding: 28px 16px 24px;
   border-radius: 14px;
   background: var(--surface);
   border: 1px solid var(--border);
@@ -934,19 +934,37 @@ a {
   align-items: center;
   gap: 14px;
   text-align: center;
+  transition: border-color 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.tech-tile:hover {
+  background: var(--surface-2);
+  border-color: var(--border-strong);
+  box-shadow: 0 18px 40px -14px rgba(0, 0, 0, 0.75);
 }
 
 .tech-icon-box {
-  width: 52px;
-  height: 52px;
+  width: 56px;
+  height: 56px;
   display: grid;
   place-items: center;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), filter 0.28s ease;
+}
+
+.tech-tile:hover .tech-icon-box {
+  transform: translateY(-2px) scale(1.1);
+  filter: drop-shadow(0 6px 14px var(--glow, rgba(255, 255, 255, 0.18)));
+}
+
+.tech-tile:hover .tech-name {
+  color: var(--text);
 }
 
 .tech-name {
   font-size: 13px;
   font-weight: 500;
   color: var(--text-muted);
+  transition: color 0.2s ease;
 }
 
 /* PROJECT DETAIL VIEW (0:22 - 0:26) */
