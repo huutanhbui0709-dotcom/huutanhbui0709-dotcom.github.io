@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>tanh.dev &mdash; Bui Huu Tanh (Ryan) Portfolio</title>
+  <meta name="description" content="Portfolio of Bui Huu Tanh (Ryan) — IT Helpdesk & Application Support Specialist (DMS, WMS, TMS, SAP, >95% SLA) and Automation / Web Systems Builder.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230B0B0D'/%3E%3Crect x='2' y='2' width='28' height='28' rx='7' fill='none' stroke='%2352525B' stroke-width='1.5'/%3E%3Cpath d='M8 9h16v3.5h-6v11h-4v-11H8z' fill='%23F4F4F5'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Graph Grid & Ambient Vignette -->
+  <div class="grid-bg" aria-hidden="true"></div>
+  <div class="vignette-bg" aria-hidden="true"></div>
+
+  <!-- Intro Splash Overlay (matches video 0:00-0:03) -->
+  <div id="intro-overlay" class="intro-overlay" aria-hidden="true">
+    <div class="intro-inner">
+      <div class="intro-icons">
+        <span class="intro-icon-circle">&lt;/&gt;</span>
+        <span class="intro-icon-circle">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </span>
+        <span class="intro-icon-circle">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        </span>
+      </div>
+      <div class="intro-title">
+        <span class="intro-line">Welcome to my</span>
+        <span class="intro-line muted">Portfolio Website</span>
+      </div>
+      <div class="intro-pill">github.com/huutanhbui0709-dotcom</div>
+    </div>
+  </div>
+
+  <!-- Floating Glass Navbar -->
+  <header class="site-header">
+    <nav class="navbar" aria-label="Primary navigation">
+      <a href="#home" class="brand-name">tanh.dev</a>
+      <div class="nav-pills" role="navigation">
+        <a href="#home" class="nav-link active" data-section="home">Home</a>
+        <a href="#about" class="nav-link" data-section="about">About</a>
+        <a href="#portfolio" class="nav-link" data-section="portfolio">Portfolio</a>
+        <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-view">
+    <!-- SECTION 1: HERO + 3D LANYARD ID CARD -->
+    <section id="home" class="section hero-section">
+      <div class="container hero-grid">
+        <div class="hero-left reveal">
+          <div class="eyebrow-row">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span class="mono-eyebrow">AVAILABLE FOR WORK</span>
+          </div>
+
+          <h1 class="hero-heading">
+            <span>IT Support &amp;</span>
+            <span class="heading-silver">Ops Builder</span>
+          </h1>
+
+          <div class="typewriter-line">
+            <span id="typewriter-text">IT Helpdesk Specialist</span><span class="cursor" aria-hidden="true">_</span>
+          </div>
+
+          <p class="hero-desc">
+            Delivering resilient enterprise support (&gt;95% OTRS SLA across 10,000+ users on DMS, WMS, TMS &amp; SAP) and crafting custom AI &amp; web automation tools that eliminate up to 90% of repetitive manual work.
+          </p>
+
+          <div class="hero-chips">
+            <span>OTRS &amp; SAP</span>
+            <span>Python &amp; JS</span>
+            <span>Vercel &amp; MySQL</span>
+          </div>
+
+          <div class="hero-micro-links">
+            <a href="#portfolio">&darr; explore my work below</a>
+            <a href="#contact">&#x2197; open to IT Ops, App Support &amp; automation roles</a>
+          </div>
+        </div>
+
+        <!-- Physics-Driven Draggable 3D Lanyard Badge -->
+        <div class="hero-right">
+          <div id="lanyard-stage" class="lanyard-stage" aria-label="Interactive 3D hanging ID card. Drag or hover to tilt.">
+            <svg id="lanyard-svg" class="lanyard-svg" viewBox="0 0 360 540" aria-hidden="true">
+              <defs>
+                <linearGradient id="strapGrad" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#17171A"/>
+                  <stop offset="50%" stop-color="#26262B"/>
+                  <stop offset="100%" stop-color="#131316"/>
+                </linearGradient>
+              </defs>
+              <circle class="strap-anchor-pin" cx="180" cy="8" r="5" fill="#52525B" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/>
+              <line id="strap-shadow" x1="180" y1="-48" x2="180" y2="150" stroke="rgba(0,0,0,0.55)" stroke-width="34" stroke-linecap="round"/>
+              <line id="strap-band" x1="180" y1="-48" x2="180" y2="150" stroke="url(#strapGrad)" stroke-width="28" stroke-linecap="butt"/>
+              <line id="strap-seam-l" x1="169" y1="-48" x2="169" y2="150" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+              <line id="strap-seam-r" x1="191" y1="-48" x2="191" y2="150" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+              <text id="strap-label" x="180" y="72" fill="rgba(255,255,255,0.44)" font-family="JetBrains Mono, monospace" font-size="9" letter-spacing="2" text-anchor="middle" transform="rotate(-90 180 72)">ID CARD &bull; TANH BH</text>
+            </svg>
+
+            <div id="lanyard-card-wrap" class="lanyard-card-wrap" role="img" aria-label="3D ID Card of Bui Huu Tanh (Ryan)">
+              <div class="lanyard-clasp" aria-hidden="true">
+                <span class="clasp-neck"></span>
+                <span class="clasp-clip"></span>
+              </div>
+              <div id="lanyard-card" class="lanyard-card">
+                <div class="card-slot-hole" aria-hidden="true"></div>
+                <div class="card-photo-frame">
+                  <img src="assets/avatar.jpg" alt="Bui Huu Tanh (Ryan)" draggable="false">
+                  <div class="card-specular" aria-hidden="true"></div>
+                </div>
+                <div class="card-footer-strip">
+                  <span class="card-id-name">BUI HUU TANH (RYAN)</span>
+                  <span class="card-id-role">IT SUPPORT &bull; 5S OPS</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="drag-hint mono-eyebrow">DRAG OR HOVER 3D BADGE</div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About section">SCROLL &darr;</a>
+    </section>
+
+    <!-- SECTION 2: ABOUT ME -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-left reveal">
+            <span class="mono-eyebrow">ABOUT ME</span>
+            <h2 class="about-name">
+              <span>Bui Huu</span>
+              <span>Tanh</span>
+              <span class="heading-silver">(Ryan)</span>
+            </h2>
+
+            <p class="about-bio">
+              Computer Networks &amp; Data Communications graduate from Can Tho University with 1.5+ years of hands-on experience in IT Helpdesk &amp; Application Support at <strong>5S Enterprise Software Solutions</strong>. Specialized in OTRS SLA operations (&gt;95%), DMS/WMS/TMS &amp; SAP incident coordination across 10,000+ users, coaching 4–5 team members, and building custom automation tools &amp; cloud web apps.
+            </p>
+
+            <blockquote class="about-quote">
+              &ldquo;Turning complex operational incidents into clean, automated, and reliable digital workflows.&rdquo;
+            </blockquote>
+
+            <div class="about-actions">
+              <button id="open-cv-btn" type="button" class="btn-light">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+                <span>View CV Summary</span>
+              </button>
+              <a href="#portfolio" class="btn-dark">
+                <span>&#x2197; View Projects</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="about-right reveal">
+            <div class="circle-portrait tilt-3d">
+              <img src="assets/avatar.jpg" alt="Portrait of Bui Huu Tanh (Ryan)">
+            </div>
+          </div>
+        </div>
+
+        <!-- 3 Stat Cards -->
+        <div class="about-stats reveal">
+          <button type="button" class="stat-box tilt-3d" data-jump-tab="projects">
+            <div class="stat-top">
+              <span class="stat-icon">&lt;/&gt;</span>
+              <span class="stat-num">6</span>
+            </div>
+            <div class="stat-bottom">
+              <span class="mono-eyebrow">PROJECTS</span>
+              <span class="arrow">&#x2197;</span>
+            </div>
+          </button>
+
+          <button type="button" class="stat-box tilt-3d" data-jump-tab="certificates">
+            <div class="stat-top">
+              <span class="stat-icon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+              </span>
+              <span class="stat-num">4</span>
+            </div>
+            <div class="stat-bottom">
+              <span class="mono-eyebrow">CERTIFICATES</span>
+              <span class="arrow">&#x2197;</span>
+            </div>
+          </button>
+
+          <button type="button" class="stat-box tilt-3d" data-jump-tab="stack">
+            <div class="stat-top">
+              <span class="stat-icon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              </span>
+              <span class="stat-num">10K+</span>
+            </div>
+            <div class="stat-bottom">
+              <span class="mono-eyebrow">USERS SUPPORTED &bull; &gt;95% SLA</span>
+              <span class="arrow">&#x2197;</span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: PORTFOLIO SHOWCASE (3 TABS + PROJECT DETAIL VIEW) -->
+    <section id="portfolio" class="section portfolio-section">
+      <div class="container">
+        <!-- Main Tabbed Showcase -->
+        <div id="showcase-main">
+          <div class="section-center-head reveal">
+            <h2 class="section-heading">Portfolio Showcase</h2>
+            <p class="section-sub">Explore my journey through production projects, verified certifications, and technical expertise.</p>
+          </div>
+
+          <div class="tab-bar reveal" role="tablist" aria-label="Portfolio sections">
+            <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="projects">Projects</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="certificates">Certificates</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="stack">Tech Stack</button>
+          </div>
+
+          <!-- TAB 1: PROJECTS -->
+          <div id="panel-projects" class="tab-panel active" role="tabpanel">
+            <div id="projects-grid" class="showcase-grid"></div>
+          </div>
+
+          <!-- TAB 2: CERTIFICATES -->
+          <div id="panel-certificates" class="tab-panel" role="tabpanel" hidden>
+            <div id="certs-grid" class="showcase-grid certs-grid"></div>
+          </div>
+
+          <!-- TAB 3: TECH STACK -->
+          <div id="panel-stack" class="tab-panel" role="tabpanel" hidden>
+            <div id="stack-grid" class="tech-grid"></div>
+          </div>
+        </div>
+
+        <!-- Project Detail View (matches video 0:22-0:26) -->
+        <div id="project-detail-view" class="project-detail" hidden>
+          <button id="detail-back-btn" type="button" class="back-btn">&larr; Back</button>
+          <div id="detail-content" class="detail-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: CONTACT ME + COMMENTS GUESTBOOK -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="section-center-head reveal">
+          <h2 class="contact-watermark">Contact Me</h2>
+          <p class="section-sub">Have something in mind? Send a message or leave a note below.</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left: Contact Form + Connect With Me -->
+          <div class="contact-col">
+            <div class="glass-card reveal">
+              <h3 class="card-heading">Get in Touch</h3>
+              <p class="card-sub">Feel free to reach out for IT Ops, Application Support, automation consulting, or web deployment.</p>
+
+              <form id="contact-form" class="dark-form">
+                <label class="input-group">
+                  <span class="input-icon">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                  </span>
+                  <input type="text" name="name" placeholder="Your Name" autocomplete="name" required>
+                </label>
+
+                <label class="input-group">
+                  <span class="input-icon">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                  </span>
+                  <input type="email" name="email" placeholder="Your Email" autocomplete="email" required>
+                </label>
+
+                <label class="input-group textarea-group">
+                  <span class="input-icon">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                  </span>
+                  <textarea name="message" rows="4" placeholder="Your Message" required></textarea>
+                </label>
+
+                <button type="submit" class="btn-light full-btn">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                  <span>Send Message</span>
+                </button>
+              </form>
+
+              <div class="connect-block">
+                <span class="connect-title">Connect With Me</span>
+                <a href="https://www.linkedin.com/in/tanh-b-b76823435" target="_blank" rel="noopener noreferrer" class="social-row full-row">
+                  <span class="social-badge">in</span>
+                  <div>
+                    <div class="social-name">LinkedIn</div>
+                    <div class="social-sub">in/tanh-b-b76823435</div>
+                  </div>
+                  <span class="social-arrow">&#x2197;</span>
+                </a>
+
+                <div class="social-mini-grid">
+                  <a href="https://github.com/huutanhbui0709-dotcom" target="_blank" rel="noopener noreferrer" class="social-row">
+                    <span class="social-badge">GH</span>
+                    <div>
+                      <div class="social-name">GitHub</div>
+                      <div class="social-sub">@huutanhbui0709</div>
+                    </div>
+                  </a>
+                  <button type="button" id="copy-email-btn" class="social-row" data-email="huutanhbui0709@gmail.com">
+                    <span class="social-badge">@</span>
+                    <div>
+                      <div class="social-name">Email</div>
+                      <div class="social-sub">huutanhbui0709</div>
+                    </div>
+                  </button>
+                  <a href="tel:+84987201889" class="social-row">
+                    <span class="social-badge">TEL</span>
+                    <div>
+                      <div class="social-name">Phone</div>
+                      <div class="social-sub">+84 987 201 889</div>
+                    </div>
+                  </a>
+                  <a href="https://search-dms-tool.vercel.app" target="_blank" rel="noopener noreferrer" class="social-row">
+                    <span class="social-badge">OPS</span>
+                    <div>
+                      <div class="social-name">DMS Tool</div>
+                      <div class="social-sub">search-dms-tool</div>
+                    </div>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Interactive Comments Guestbook -->
+          <div class="contact-col">
+            <div class="glass-card reveal">
+              <h3 class="card-heading">Comments</h3>
+              <p class="card-sub">Leave your thoughts here</p>
+
+              <form id="comment-form" class="dark-form">
+                <label class="input-group">
+                  <input type="text" id="comment-name" placeholder="Your Name" autocomplete="name" required>
+                </label>
+                <label class="input-group textarea-group">
+                  <textarea id="comment-text" rows="3" placeholder="Your Comment" required></textarea>
+                </label>
+                <button type="submit" class="btn-light full-btn">Post Comment</button>
+              </form>
+
+              <div id="comments-list" class="comments-list"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      &copy; 2026 Bui Huu Tanh (Ryan) &mdash; Can Tho, Viet Nam. All rights reserved.
+    </div>
+  </footer>
+
+  <!-- Certificate / CV Modal Lightbox -->
+  <div id="modal-overlay" class="modal-overlay" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button id="modal-close" type="button" class="modal-close" aria-label="Close modal">&times;</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
