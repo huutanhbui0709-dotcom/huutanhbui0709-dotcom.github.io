@@ -5,6 +5,22 @@ const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matc
 // ---------------------------------------------------------------------------
 const PROJECTS = [
   {
+    id: 'RTEditV',
+    badge: 'AI / VIDEO',
+    title: 'RTEditV',
+    subtitle: 'Video Editor & Speaker Separation',
+    summary:
+      'Client-first CapCut-style video editor & Vietnamese 3-AI speaker diarization studio built with WebCodecs, Mediabunny, Cloudflare Workers/D1/R2, and Kaggle ONNX.',
+    tech: ['TypeScript', 'React', 'WebCodecs', 'Cloudflare'],
+    features: [
+      'Streaming MP4 edit & direct-to-disk export with stream-copy and GPU bitrate budgeting',
+      '3-AI consensus speaker diarization (pyannote, CAM++, ERes2Net) with locked-sync audio cuts',
+      'Multi-account D1 & R2 project persistence with offline browser fallback and SRT/VTT export',
+    ],
+    repoUrl: 'https://github.com/huutanhbui0709-dotcom/RTEditV',
+    liveUrl: 'https://rteditv.samnach52.workers.dev',
+  },
+  {
     id: 'vietvoice-ai-dubbing-',
     badge: 'AI / STUDIO',
     title: 'vietvoice-ai-dubbing-',
