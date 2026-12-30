@@ -5,6 +5,22 @@ const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matc
 // ---------------------------------------------------------------------------
 const PROJECTS = [
   {
+    id: 'RTMeeting',
+    badge: 'AI / MEETING',
+    title: 'RTMeeting (Sổ Họp)',
+    subtitle: 'Meeting Recorder & AI Minutes',
+    summary:
+      'Windows tray meeting recorder that detects calls, captures mic & system audio separately, then transcribes Vietnamese-English speech and extracts decisions, action items and owners — stored and shared on Cloudflare.',
+    tech: ['C#', '.NET / WPF', 'TypeScript', 'Cloudflare'],
+    features: [
+      'Silence-aware 5-minute chunking with live AI transcription and resumable R2 multipart upload for 1-3 hour meetings',
+      'Multi-engine STT (Gemini, Whisper, offline Gipformer) with timestamp-grounded summaries, decisions and action items',
+      'Google sign-in, per-meeting owner/editor/viewer sharing, synced dual-channel playback and Word/PDF export',
+    ],
+    repoUrl: 'https://github.com/huutanhbui0709-dotcom/RTMeeting',
+    liveUrl: 'https://rtmeeting.samnach52.workers.dev',
+  },
+  {
     id: 'RTEditV',
     badge: 'AI / VIDEO',
     title: 'RTEditV',
